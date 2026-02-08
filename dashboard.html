@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>User Dashboard | BlueLift Network</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="index.html">BlueLift<span>Network</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+      <div class="nav-links" id="primary-nav">
+        <a href="about.html">About</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="compensation.html">Income Plan</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a class="btn ghost" href="login.html">Logout</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-hero">
+    <h1>Member Dashboard</h1>
+    <p>Welcome, <span id="member-name">Member</span> — your earnings, team metrics, and withdrawals in one place.</p>
+  </section>
+
+  <main class="page-content" id="dashboard">
+    <div class="dashboard-grid">
+      <div class="dashboard-card">
+        <h3>Total Earnings</h3>
+        <p class="amount" id="total-earnings">₹ 0</p>
+        <p class="card-note">Lifetime income</p>
+      </div>
+      <div class="dashboard-card">
+        <h3>Wallet Balance</h3>
+        <p class="amount" id="wallet-balance">₹ 0</p>
+        <p class="card-note">Available for withdrawal</p>
+      </div>
+      <div class="dashboard-card">
+        <h3>Total Referrals</h3>
+        <p class="amount" id="total-referrals">0</p>
+        <p class="card-note">Direct + indirect</p>
+      </div>
+      <div class="dashboard-card">
+        <h3>Team Size</h3>
+        <p class="amount" id="team-size">0</p>
+        <p class="card-note">Across 3 levels</p>
+      </div>
+    </div>
+
+    <div>
+      <h2>Income history</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Date</th>
+            <th>Type</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>12 Feb 2025</td>
+            <td>Direct referral</td>
+            <td>₹ 1,200</td>
+            <td><span class="tag">Approved</span></td>
+          </tr>
+          <tr>
+            <td>09 Feb 2025</td>
+            <td>Level income</td>
+            <td>₹ 750</td>
+            <td><span class="tag">Approved</span></td>
+          </tr>
+          <tr>
+            <td>05 Feb 2025</td>
+            <td>Performance bonus</td>
+            <td>₹ 2,500</td>
+            <td><span class="tag">Approved</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div>
+      <h2>Withdrawal history</h2>
+      <table class="table">
+        <thead>
+          <tr>
+            <th>Request</th>
+            <th>Method</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>10 Feb 2025</td>
+            <td>UPI</td>
+            <td>₹ 5,000</td>
+            <td><span class="tag">Processed</span></td>
+          </tr>
+          <tr>
+            <td>30 Jan 2025</td>
+            <td>Bank Transfer</td>
+            <td>₹ 7,500</td>
+            <td><span class="tag">Processed</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="info-grid">
+      <article class="info-card">
+        <h3>Profile & KYC</h3>
+        <p>Update personal information, upload documents, and manage payout preferences.</p>
+      </article>
+      <article class="info-card">
+        <h3>Team analytics</h3>
+        <p>View level-wise team performance and drill into downline activity.</p>
+      </article>
+      <article class="info-card">
+        <h3>Referral link</h3>
+        <p>Share: <span id="referral-link">bluelift.in/join?ref=BLU12345</span></p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h3>BlueLift Network</h3>
+        <p>Secure MLM growth platform for the Indian market.</p>
+        <p class="small">Email: support@blueliftnetwork.in</p>
+        <p class="small">Phone: +91 90000 12345</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="about.html">About Us</a>
+        <a href="how-it-works.html">How It Works</a>
+        <a href="compensation.html">Compensation Plan</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <a href="#">LinkedIn</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+      </div>
+    </div>
+    <p class="footer-bottom">© 2025 BlueLift Network. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
